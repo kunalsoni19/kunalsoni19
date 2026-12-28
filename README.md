@@ -2,7 +2,7 @@
 
 **Data Analyst | Statistics Graduate (DU) | SQL · Python · Power BI · Excel**
 
-B.Sc. (Hons.) Statistics graduate from Kirori Mal College, University of Delhi, and ranked **joint 2nd of 45** in the Data Analytics & BI program at SSCBS. I build end-to-end credit risk, forecasting, and business analytics solutions—from SQL/Python pipelines to Power BI dashboards and Streamlit apps.
+B.Sc. (Hons.) Statistics graduate from Kirori Mal College, University of Delhi, and ranked **2nd of 45** in the Data Analytics & BI program at SSCBS. I build end-to-end credit risk, forecasting, and business analytics solutions—from SQL/Python pipelines to Power BI dashboards and Streamlit apps.
 
 ---
 
